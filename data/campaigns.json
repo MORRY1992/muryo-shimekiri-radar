@@ -390,7 +390,7 @@
     "purchaseDeadline": null,
     "redemptionDeadline": null,
     "daily": false,
-    "verificationStatus": "pending",
+    "verificationStatus": "ended",
     "id": "choices-sample-202610",
     "title": "ChoiceS 犬猫フードの無料サンプル",
     "organizer": "アース・ペット",
@@ -426,6 +426,11 @@
         "at": "2026-11-04T23:04:48.743Z",
         "kind": "review-required",
         "note": "確認期限の経過、または締切時刻未公表のため再確認待ち"
+      },
+      {
+        "at": "2026-11-30T23:08:53.330Z",
+        "kind": "expired",
+        "note": "記録済みの応募期限を経過。終了履歴へ移動。"
       }
     ],
     "eligibility": "日本国内居住者、1住所1回。配布予定数に達すると早期終了の場合あり。",
@@ -491,7 +496,7 @@
     "purchaseDeadline": null,
     "redemptionDeadline": null,
     "daily": false,
-    "verificationStatus": "pending",
+    "verificationStatus": "ended",
     "id": "jema-oven-quiz-202610",
     "title": "オーブンレンジの日 クイズプレゼント",
     "organizer": "日本電機工業会（JEMA）",
@@ -529,6 +534,11 @@
         "at": "2026-11-04T23:04:48.743Z",
         "kind": "review-required",
         "note": "確認期限の経過、または締切時刻未公表のため再確認待ち"
+      },
+      {
+        "at": "2026-11-30T23:08:53.330Z",
+        "kind": "expired",
+        "note": "記録済みの応募期限を経過。終了履歴へ移動。"
       }
     ],
     "eligibility": "1人1回。複数回応募は無効。フォームは国内住所を入力する形式。",
@@ -544,7 +554,7 @@
     "purchaseDeadline": null,
     "redemptionDeadline": "2026-12-15T23:59:00+09:00",
     "daily": true,
-    "verificationStatus": "pending",
+    "verificationStatus": "ended",
     "id": "ponta-black-everyday-202611",
     "title": "Ponta BLACK EVERYDAY 無料ガチャ",
     "organizer": "ロイヤリティ マーケティング（Ponta）",
@@ -581,6 +591,11 @@
         "at": "2026-11-04T23:04:48.743Z",
         "kind": "review-required",
         "note": "確認期限の経過、または締切時刻未公表のため再確認待ち"
+      },
+      {
+        "at": "2026-11-30T23:08:53.330Z",
+        "kind": "expired",
+        "note": "記録済みの応募期限を経過。終了履歴へ移動。"
       }
     ],
     "eligibility": "各ガチャは1日3回または4回。挑戦権は毎日0時リセット。Ponta会員・アプリ等が必要。",
@@ -596,7 +611,7 @@
     "purchaseDeadline": null,
     "redemptionDeadline": null,
     "daily": false,
-    "verificationStatus": "pending",
+    "verificationStatus": "ended",
     "id": "yuskin-teare-202611",
     "title": "ユースキン 手荒れ救おうプロジェクト 第3弾",
     "organizer": "ユースキン製薬",
@@ -633,6 +648,11 @@
         "at": "2026-11-04T23:04:48.743Z",
         "kind": "review-required",
         "note": "確認期限の経過、または締切時刻未公表のため再確認待ち"
+      },
+      {
+        "at": "2026-11-30T23:08:53.330Z",
+        "kind": "expired",
+        "note": "記録済みの応募期限を経過。終了履歴へ移動。"
       }
     ],
     "eligibility": "日本国内在住。各回1人1回。未成年者は親権者同意が必要。",
@@ -867,7 +887,7 @@
     "sourceUrls": [
       "https://www.lawson.co.jp/lab/app/art/1534177_8411.html"
     ],
-    "lastVerifiedAt": "2026-11-29T08:09:33.000+09:00",
+    "lastVerifiedAt": "2026-12-01T08:08:00+09:00",
     "collectionMode": "manual-review",
     "history": [
       {
@@ -884,6 +904,11 @@
         "at": "2026-11-29T08:09:33.000+09:00",
         "kind": "verified",
         "note": "既存11/29 08時の限定手動確認。公式3本文で連携12/28/券12/31、飲料・ガーナの購入発券11/30と引換12/14・12/7、対象・対象外・購入必須の区別を再照合。条件差分なし。実券受領/購入/引換は未実施。"
+      },
+      {
+        "at": "2026-12-01T08:08:00+09:00",
+        "kind": "verified",
+        "note": "12/1朝、公式本文の新規アプリ連携12/28・券利用12/31各23:59、購入不要/既連携除外/スマホレジ対象外を再照合。券受領未実施。"
       }
     ],
     "eligibility": "過去に連携歴のあるローソンID・ポイントカードは対象外。ポイントカード1つにつき1回。",
@@ -905,7 +930,7 @@
     "purchaseDate": "2026-11-30",
     "redemptionDeadline": null,
     "daily": false,
-    "verificationStatus": "verified",
+    "verificationStatus": "ended",
     "organizer": "ローソン",
     "category": "コンビニ・スーパー",
     "awardType": "all",
@@ -945,6 +970,11 @@
         "at": "2026-11-29T08:09:33.000+09:00",
         "kind": "verified",
         "note": "既存11/29 08時の限定手動確認。公式3本文で連携12/28/券12/31、飲料・ガーナの購入発券11/30と引換12/14・12/7、対象・対象外・購入必須の区別を再照合。条件差分なし。実券受領/購入/引換は未実施。"
+      },
+      {
+        "at": "2026-11-30T23:08:53.330Z",
+        "kind": "expired",
+        "note": "記録済みの応募期限を経過。終了履歴へ移動。"
       }
     ]
   },
@@ -963,7 +993,7 @@
     "purchaseDate": "2026-11-30",
     "redemptionDeadline": null,
     "daily": false,
-    "verificationStatus": "verified",
+    "verificationStatus": "ended",
     "organizer": "ローソン",
     "category": "コンビニ・スーパー",
     "awardType": "all",
@@ -1003,6 +1033,59 @@
         "at": "2026-11-29T08:09:33.000+09:00",
         "kind": "verified",
         "note": "既存11/29 08時の限定手動確認。公式3本文で連携12/28/券12/31、飲料・ガーナの購入発券11/30と引換12/14・12/7、対象・対象外・購入必須の区別を再照合。条件差分なし。実券受領/購入/引換は未実施。"
+      },
+      {
+        "at": "2026-11-30T23:08:53.330Z",
+        "kind": "expired",
+        "note": "記録済みの応募期限を経過。終了履歴へ移動。"
+      }
+    ]
+  },
+  {
+    "id": "lawson-fanta-receipt-20261201",
+    "title": "ローソン対象ファンタ購入で、翌週から使えるジンジャーエール無料券",
+    "benefit": "ファンタグレープ500mlまたはファンタオレンジ500mlを購入すると、カナダドライ ジンジャーエール500mlの持ち帰り無料券。",
+    "costs": "対象飲料の購入が必要。ローソン標準税込価格は各183円。来店費別。",
+    "redemptionDate": "2026-12-21",
+    "officialUrl": "https://www.lawson.co.jp/recommend/sale/detail/1535067_3677.html",
+    "startAt": null,
+    "startDate": "2026-12-01",
+    "endAt": null,
+    "endDate": "2026-12-07",
+    "purchaseDeadline": null,
+    "purchaseDate": "2026-12-07",
+    "redemptionDeadline": null,
+    "daily": false,
+    "verificationStatus": "verified",
+    "organizer": "ローソン",
+    "category": "コンビニ・スーパー",
+    "awardType": "all",
+    "purchaseRequired": true,
+    "registrationRequired": false,
+    "snsRequired": false,
+    "region": [
+      "全国"
+    ],
+    "channel": "店舗",
+    "collectionMode": "manual-review",
+    "lastVerifiedAt": "2026-12-01T08:08:00+09:00",
+    "sourceUrls": [
+      "https://www.lawson.co.jp/recommend/sale/detail/1535067_3677.html"
+    ],
+    "method": "12/1〜12/7に対象商品を購入してレシート券を受け取り、12/8〜12/21に対象品と引換。",
+    "eligibility": "対象商品を店舗で購入した方。購入なしの無料配布ではありません。",
+    "notes": [
+      "発券/購入12/1〜7、引換12/8〜21。時刻未公表。",
+      "ローソンストア100・Lミニマート除く。ナチュラルローソンは発券不可・利用可。",
+      "持ち帰り限定、イートイン税率差額あり。一部取扱いなし。スマホレジ対象外。",
+      "対象1本につき券1枚、1会計30枚まで。別店舗利用可。発行店コード/日時なしは無効。",
+      "購入/券受領/引換は未実施。"
+    ],
+    "history": [
+      {
+        "at": "2026-12-01T08:08:00+09:00",
+        "kind": "created",
+        "note": "公式新着と個別本文で対象・購入必須・発券/引換期間・除外条件を限定手動確認。時刻補完なし。"
       }
     ]
   }
