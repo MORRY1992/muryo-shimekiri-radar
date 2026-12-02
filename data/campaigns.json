@@ -1088,5 +1088,55 @@
         "note": "公式新着と個別本文で対象・購入必須・発券/引換期間・除外条件を限定手動確認。時刻補完なし。"
       }
     ]
+  },
+  {
+    "id": "lawson-kiritto-tokusui-receipt-20261201",
+    "title": "ローソン対象きりっと果実購入で、翌週から使える特水無料券",
+    "organizer": "ローソン",
+    "category": "コンビニ・スーパー",
+    "benefit": "対象の天然水 きりっと果実600mlを1本購入すると、翌週から対象の特水600mlと引き換えられるレシート無料券が1枚付きます。",
+    "awardType": "all",
+    "purchaseRequired": true,
+    "registrationRequired": false,
+    "snsRequired": false,
+    "region": [
+      "全国"
+    ],
+    "costs": "対象飲料の購入が必要。ローソン標準税込価格は各171円。来店費・通信費等は別。",
+    "method": "12/1〜12/7に対象飲料を購入してレシート券を受け取り、12/8〜12/21に特水600mlと引き換えます。",
+    "notes": [
+      "対象はサントリー 天然水 きりっと果実 2種のぶどう＆もも600ml、またはオレンジ＆マンゴー600ml。冷凍PET590mlは発券対象外。",
+      "ローソンストア100・Lミニマート除く。一部取扱いのない店舗があります。",
+      "持ち帰り限定。イートイン利用時は税率差額が生じます。スマホレジ決済は対象外。",
+      "対象1本につき券1枚、1会計30枚まで。発券と異なる店舗でも利用可能。発行店コード・発行日時のない券は無効。",
+      "各期間の時刻は未公表。購入・券受領・引換は実施していません。"
+    ],
+    "officialUrl": "https://www.lawson.co.jp/recommend/sale/detail/1535068_3677.html",
+    "channel": "店舗",
+    "sourceUrls": [
+      "https://www.lawson.co.jp/recommend/sale/",
+      "https://www.lawson.co.jp/recommend/sale/detail/1535068_3677.html"
+    ],
+    "startAt": null,
+    "startDate": "2026-12-01",
+    "endAt": null,
+    "endDate": "2026-12-07",
+    "purchaseDeadline": null,
+    "purchaseDate": "2026-12-07",
+    "redemptionStartAt": null,
+    "redemptionStartDate": "2026-12-08",
+    "redemptionDeadline": null,
+    "redemptionDate": "2026-12-21",
+    "daily": false,
+    "verificationStatus": "verified",
+    "lastVerifiedAt": "2026-12-02T15:17:44+09:00",
+    "collectionMode": "manual-review",
+    "history": [
+      {
+        "at": "2026-12-02T15:17:44+09:00",
+        "kind": "created",
+        "note": "既存15時枠の公式セール一覧と個別本文で、購入対象・発券対象外の冷凍PET・購入/引換期間・除外条件を限定手動確認。購入必須の特典として自作文で記録。時刻の補完、実購入・引換、無人取得はしていない。"
+      }
+    ]
   }
 ]
